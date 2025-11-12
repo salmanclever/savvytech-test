@@ -22,10 +22,12 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       ghost: 'text-gray-600 hover:bg-gray-100 active:bg-gray-200 focus:ring-gray-300',
     };
 
+    const classNames = className || '';
+
     return (
       <button
         ref={ref}
-        className={`${baseStyle} ${sizeStyles[size]} ${variantStyles[variant]} ${className}`}
+        className={`${baseStyle} ${sizeStyles[size]} ${variantStyles[variant]} ${className} ${classNames}`}
         {...props}
       >
         {children}
